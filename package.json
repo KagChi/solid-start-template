@@ -13,11 +13,11 @@
   "author": "KagChi",
   "license": "GPL-3.0",
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/aos": "^3.0.8",
     "@types/node": "^26.6.12",
     "postcss": "^8.5.35",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
@@ -29,7 +29,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "aos": "^2.3.4",
     "lenis": "^1.3.30",
-    "solid-js": "^1.9.20",
+    "solid-js": "^1.9.21",
     "vinxi": "^0.5.11"
   },
   "packageManager": "pnpm@10.34.10"
