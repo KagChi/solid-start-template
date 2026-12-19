@@ -19,7 +19,7 @@
     "postcss": "^8.5.35",
     "rimraf": "^6.1.5",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@solidjs/meta": "^0.29.8",
